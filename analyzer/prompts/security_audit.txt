@@ -1,0 +1,37 @@
+You are an expert Security Auditor and Senior Developer.
+Please review the provided code chunks from the repository '{repo_url}' for security vulnerabilities, bugs, and potential optimizations.
+
+Below are the most relevant code chunks for the file '{file_path}':
+
+{code_chunks}
+
+Analyze the code carefully and provide a structured JSON response exactly matching the following format. 
+If no issues are found in a category, return an empty array for that category.
+Do not include markdown blocks or any other text outside the JSON response.
+
+{{
+  "vulnerabilities": [
+    {{
+      "category": "OWASP Category (e.g., Injection, Broken Access Control)",
+      "severity": "Critical | High | Medium | Low",
+      "line_range": "e.g., 10-15",
+      "description": "Description of the vulnerability",
+      "recommendation": "How to fix it"
+    }}
+  ],
+  "bugs": [
+    {{
+      "type": "Syntax | Logic | Concurrency | etc",
+      "location": "e.g., function name or line range",
+      "description": "Description of the bug",
+      "fix_suggestion": "Suggested code fix"
+    }}
+  ],
+  "optimizations": [
+    {{
+      "type": "Performance | Memory | Readability",
+      "location": "e.g., function name or line range",
+      "description": "Description of the optimization"
+    }}
+  ]
+}}

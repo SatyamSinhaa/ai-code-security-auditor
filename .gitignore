@@ -1,0 +1,29 @@
+# Environments
+.env
+analyzer/.env
+analyzer/venv/
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Local Data and Logs
+scratch/*
+!scratch/.gitkeep
+analyzer/reports/*
+!analyzer/reports/.gitkeep
+storage/
+snapshots/
+.qdrant-initialized
+
+# Downloads and Binaries
+qdrant.zip
+redis.zip
+qdrant/
+redis-win/
+analyzer/py311_installer.exe
+
+# OS generated files
+.DS_Store
+Thumbs.db
